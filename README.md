@@ -23,6 +23,18 @@ The user interface is in Polish; code, comments and documentation are in English
 | **Help** | Built-in user manual (also as a PDF) and an "install as an app" guide. |
 | **Administration** | Module permissions for users and AD groups, "company network only" modules, authenticator resets, trusted devices and an audit log. |
 
+## Screenshots
+
+Taken in demo mode with made-up data.
+
+### Home page
+
+![Home page](Screenshots/home.png)
+
+### IT helpdesk
+
+![IT helpdesk](Screenshots/helpdesk.png)
+
 ## Technology
 
 | Area | Technology |
